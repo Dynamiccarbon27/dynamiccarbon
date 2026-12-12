@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 110" width="100%" height="100%">
+  <defs>
+    <linearGradient id="hMainFlameGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00a3e0"/>
+      <stop offset="35%" stop-color="#0066cc"/>
+      <stop offset="75%" stop-color="#003399"/>
+      <stop offset="100%" stop-color="#001a52"/>
+    </linearGradient>
+
+    <linearGradient id="hCyanInnerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#72d6ff"/>
+      <stop offset="50%" stop-color="#00a8ea"/>
+      <stop offset="100%" stop-color="#0066cc"/>
+    </linearGradient>
+
+    <linearGradient id="hGreenAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#16a34a"/>
+      <stop offset="100%" stop-color="#15803d" stop-opacity="0.15"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Flame / Water Drop Mark on Left -->
+  <g transform="translate(50, 52) scale(0.42)">
+    <path d="M 0,-105 C 22,-65 72,-20 72,36 C 72,82 40,110 0,110 C -52,110 -72,75 -72,36 C -72,-5 -25,-52 -48,-90 Z" fill="url(#hMainFlameGrad)"/>
+    <path d="M -10,-85 C 5,-50 48,-12 48,32 C 48,64 22,82 -10,82 C -42,82 -54,55 -54,28 C -54,-5 -20,-38 -32,-70 Z" fill="url(#hCyanInnerGrad)" opacity="0.95"/>
+    <path d="M -28,54 C -36,36 -28,15 -14,2 C 2,-12 24,-24 24,0 C 24,22 8,38 -12,48 C -22,54 -25,58 -28,54 Z" fill="#ffffff"/>
+    <circle cx="-12" cy="26" r="21" fill="#ffffff"/>
+  </g>
+
+  <!-- DYNAMIC CARBON Main Text -->
+  <text x="115" y="55" font-family="'Inter', 'Montserrat', 'Helvetica Neue', Arial, sans-serif" font-weight="900" font-size="32" letter-spacing="0.5">
+    <tspan fill="#002d62">DYNAMIC </tspan>
+    <tspan fill="#000000">CARBON</tspan>
+  </text>
+
+  <!-- Tagline: Partners in Success -->
+  <text x="115" y="80" font-family="'Inter', 'Montserrat', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="15" fill="#002d62" letter-spacing="0.4">
+    Partners in Success
+  </text>
+
+  <!-- Green Accent Line Under Tagline -->
+  <path d="M 285 76 L 345 76 L 345 78 L 285 78 Z" fill="url(#hGreenAccent)"/>
+</svg>

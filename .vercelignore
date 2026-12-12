@@ -1,0 +1,13 @@
+node_modules/
+.next/
+.vercel/
+backend/
+public/
+src/app/
+next.config.js
+next-env.d.ts
+tsconfig.json
+tailwind.config.js
+postcss.config.js
+.DS_Store
+Thumbs.db

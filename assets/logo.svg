@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 420" width="100%" height="100%">
+  <defs>
+    <!-- Outer flame main dark blue gradient -->
+    <linearGradient id="mainFlameGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00a3e0"/>
+      <stop offset="35%" stop-color="#0066cc"/>
+      <stop offset="75%" stop-color="#003399"/>
+      <stop offset="100%" stop-color="#001a52"/>
+    </linearGradient>
+
+    <!-- Inner left bright cyan fluid gradient -->
+    <linearGradient id="cyanInnerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#72d6ff"/>
+      <stop offset="50%" stop-color="#00a8ea"/>
+      <stop offset="100%" stop-color="#0066cc"/>
+    </linearGradient>
+
+    <!-- Green side lines gradient -->
+    <linearGradient id="greenAccentLeft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#15803d" stop-opacity="0.2"/>
+      <stop offset="50%" stop-color="#16a34a"/>
+      <stop offset="100%" stop-color="#15803d"/>
+    </linearGradient>
+    <linearGradient id="greenAccentRight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#15803d"/>
+      <stop offset="50%" stop-color="#16a34a"/>
+      <stop offset="100%" stop-color="#15803d" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Flame / Water Drop Mark -->
+  <g transform="translate(250, 120)">
+    <!-- Outer Teardrop Flame Body -->
+    <path d="M 0,-105 C 22,-65 72,-20 72,36 C 72,82 40,110 0,110 C -52,110 -72,75 -72,36 C -72,-5 -25,-52 -48,-90 Z" fill="url(#mainFlameGrad)"/>
+    
+    <!-- Inner Cyan Flame Layer -->
+    <path d="M -10,-85 C 5,-50 48,-12 48,32 C 48,64 22,82 -10,82 C -42,82 -54,55 -54,28 C -54,-5 -20,-38 -32,-70 Z" fill="url(#cyanInnerGrad)" opacity="0.95"/>
+    
+    <!-- White Inner Cutout & Swoop (Head & Inner Flame Curve) -->
+    <path d="M -28,54 C -36,36 -28,15 -14,2 C 2,-12 24,-24 24,0 C 24,22 8,38 -12,48 C -22,54 -25,58 -28,54 Z" fill="#ffffff"/>
+    <circle cx="-12" cy="26" r="21" fill="#ffffff"/>
+  </g>
+
+  <!-- DYNAMIC CARBON Main Text -->
+  <text x="250" y="295" text-anchor="middle" font-family="'Inter', 'Montserrat', 'Helvetica Neue', Arial, sans-serif" font-weight="900" font-size="46" letter-spacing="1">
+    <tspan fill="#002d62">DYNAMIC </tspan>
+    <tspan fill="#000000">CARBON</tspan>
+  </text>
+
+  <!-- Left Green Tapered Line -->
+  <path d="M 50 342 Q 100 340 150 341 L 150 345 Q 100 343 50 342 Z" fill="url(#greenAccentLeft)"/>
+
+  <!-- Tagline: Partners in Success -->
+  <text x="250" y="347" text-anchor="middle" font-family="'Inter', 'Montserrat', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="22" fill="#002d62" letter-spacing="0.5">
+    Partners in Success
+  </text>
+
+  <!-- Right Green Tapered Line -->
+  <path d="M 350 341 Q 400 340 450 342 Q 400 343 350 345 Z" fill="url(#greenAccentRight)"/>
+</svg>

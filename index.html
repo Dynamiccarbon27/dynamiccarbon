@@ -1,0 +1,613 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Dynamic Carbons B2B website and AI-powered sales platform for activated carbon and filtration media." />
+    <title>Dynamic Carbons | Activated Carbon & Filtration Media</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" data-header>
+      <a class="brand" href="#home" aria-label="Dynamic Carbon home">
+        <img class="site-logo" src="./assets/logo.png" alt="Dynamic Carbon - Partners in Success" />
+        <div class="brand-text">
+          <span class="brand-name">DYNAMIC CARBON</span>
+          <small class="brand-tagline">Partners in Success</small>
+        </div>
+      </a>
+      <button class="menu-button" type="button" data-menu-button aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav" data-site-nav>
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#quote">Quotation Request</a>
+        <a href="#ai-tools">AI Tools</a>
+        <a href="#resources">Resources</a>
+        <a href="#admin">Admin</a>
+      </nav>
+      <a class="header-cta" href="#quote">Request Quote</a>
+    </header>
+
+    <main id="main">
+      <section id="home" class="hero-slider-section">
+        <div class="hero-slider" data-hero-slider>
+          <div class="hero-slides" data-hero-slides>
+            <!-- Slide 1 -->
+            <div class="hero-slide active" style="background-image: linear-gradient(rgba(8, 35, 75, 0.68), rgba(8, 35, 75, 0.76)), url('https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1920&q=80');">
+              <div class="hero-slide-content">
+                <p class="hero-eyebrow">Activated Carbon & Water Treatment Media</p>
+                <h1>Anthracite, Manganese Dioxide & Specialty Media – All in One Place</h1>
+                <p class="hero-subtitle">Reliable filtration products for industrial and commercial buyers.</p>
+                <div class="hero-slide-actions">
+                  <a class="button hero-btn" href="#products">View Products</a>
+                  <button class="button hero-btn-secondary" type="button" data-open-finder>Get Product Recommendation</button>
+                </div>
+              </div>
+            </div>
+            <!-- Slide 2 -->
+            <div class="hero-slide" style="background-image: linear-gradient(rgba(8, 35, 75, 0.68), rgba(8, 35, 75, 0.76)), url('https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=1920&q=80');">
+              <div class="hero-slide-content">
+                <p class="hero-eyebrow">Global Manufacturer & Exporter</p>
+                <h1>Exporting Filtration Products to 20+ Countries</h1>
+                <p class="hero-subtitle">Fast, reliable shipping of high-performance filtration media across 20+ countries worldwide.</p>
+                <div class="hero-slide-actions">
+                  <a class="button hero-btn" href="#quote">Contact Us</a>
+                  <a class="button hero-btn-secondary" href="#products">View Products</a>
+                </div>
+              </div>
+            </div>
+            <!-- Slide 3 -->
+            <div class="hero-slide" style="background-image: linear-gradient(rgba(8, 35, 75, 0.68), rgba(8, 35, 75, 0.76)), url('https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1920&q=80');">
+              <div class="hero-slide-content">
+                <p class="hero-eyebrow">Industrial Adsorption & Filtration</p>
+                <h1>Premium Activated Carbon for Industrial & Municipal Needs</h1>
+                <p class="hero-subtitle">Granular, coconut shell, coal-based, and impregnated media for water, air, and gas treatment.</p>
+                <div class="hero-slide-actions">
+                  <a class="button hero-btn" href="#products">View More</a>
+                  <button class="button hero-btn-secondary" type="button" data-chat-open>Talk to AI</button>
+                </div>
+              </div>
+            </div>
+            <!-- Slide 4 -->
+            <div class="hero-slide" style="background-image: linear-gradient(rgba(8, 35, 75, 0.68), rgba(8, 35, 75, 0.76)), url('https://images.unsplash.com/photo-1513828583688-c52646db42da?auto=format&fit=crop&w=1920&q=80');">
+              <div class="hero-slide-content">
+                <p class="hero-eyebrow">Turnkey Filtration Solutions</p>
+                <h1>Supplying Quality Filtration Products & Services Worldwide</h1>
+                <p class="hero-subtitle">Complete media packages, RO membranes, pressure vessels, and dosing systems.</p>
+                <div class="hero-slide-actions">
+                  <a class="button hero-btn" href="#applications">View Services</a>
+                  <a class="button hero-btn-secondary" href="#quote">Request a Quote</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slider Controls -->
+          <button class="slider-arrow prev" type="button" data-slider-prev aria-label="Previous slide">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+          </button>
+          <button class="slider-arrow next" type="button" data-slider-next aria-label="Next slide">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+          </button>
+
+          <div class="slider-dots" data-slider-dots></div>
+        </div>
+
+        <!-- Floating Trust Banner overlay at hero bottom (matching reference images) -->
+        <div class="hero-trust-bar-container">
+          <div class="hero-trust-bar">
+            <div class="trust-column">
+              <div class="trust-icon">
+                <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg>
+              </div>
+              <div class="trust-text">
+                <strong>Assured Quality</strong>
+                <p>Certified, tested, premium products for consistent...</p>
+              </div>
+            </div>
+            <div class="trust-divider"></div>
+            <div class="trust-column">
+              <div class="trust-icon">
+                <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13" rx="2"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+              </div>
+              <div class="trust-text">
+                <strong>Timely Delivery</strong>
+                <p>Fast, reliable shipping to ensure your projects never...</p>
+              </div>
+            </div>
+            <div class="trust-divider"></div>
+            <div class="trust-column">
+              <div class="trust-icon">
+                <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+              </div>
+              <div class="trust-text">
+                <strong>Global Reach</strong>
+                <p>Supplying filtration solutions to 20+ countries worldwide.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="about-section page-section soft">
+        <div class="section-heading centered">
+          <p class="eyebrow">About Dynamic Carbon</p>
+          <h2>Purifying Water. Enhancing Performance. Building Sustainable Solutions.</h2>
+          <p class="about-lead"><strong>Dynamic Carbon Private Limited</strong> is an emerging industrial solutions company specializing in <strong>activated carbon, filtration media, water treatment components, industrial filtration systems, pumps, and air & gas purification solutions</strong>.</p>
+        </div>
+
+        <div class="about-grid">
+          <article class="about-main-card">
+            <h3>Comprehensive Filtration & Purification Solutions</h3>
+            <p>We are committed to helping industries achieve cleaner water, improved process efficiency, reliable filtration, and sustainable operations through high-quality products and application-focused solutions.</p>
+            <p>Our portfolio brings together a comprehensive range of <strong>activated carbon and filtration technologies</strong>, including Granular Activated Carbon (GAC), Powdered Activated Carbon (PAC), coconut-shell and coal-based activated carbon, impregnated carbon, silica sand, anthracite, manganese sand, gravel, filter sand, and other specialized filtration media.</p>
+            <p>Beyond filtration media, Dynamic Carbon provides a wide range of <strong>water-treatment and industrial components</strong>, including RO membranes, pressure vessels, cartridge filters and housings, FRP vessels, water filtration systems, bag filters, housing filters, PP filter cartridges, activated carbon tanks, dosing systems, RO high-pressure pumps, dewatering pumps, multistage pumps, booster pumps, and related accessories.</p>
+          </article>
+
+          <aside class="about-side-card">
+            <div class="side-card-badge">Our Approach</div>
+            <h4>The Right Technology, Application & Support</h4>
+            <p>At Dynamic Carbon, we believe that effective industrial water and air treatment requires more than individual products. It requires <strong>the right technology, the right application, and the right support</strong>.</p>
+            <p>Our approach is built around understanding customer requirements and providing solutions that balance <strong>performance, reliability, cost-effectiveness, and long-term operational value</strong>.</p>
+            
+            <div class="industries-block">
+              <strong>Industries We Serve:</strong>
+              <div class="industry-tags">
+                <span>Water & Wastewater</span>
+                <span>Oil & Gas</span>
+                <span>Refineries & Petrochemicals</span>
+                <span>Food & Beverage</span>
+                <span>Pharmaceutical</span>
+                <span>Chemical Industries</span>
+                <span>Power Plants</span>
+                <span>Municipal Water</span>
+                <span>Industrial Manufacturing</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <!-- Our Commitment Grid -->
+        <div class="commitment-section">
+          <div class="section-heading centered compact">
+            <p class="eyebrow">Our Commitment</p>
+            <h3>Built on Four Core Principles</h3>
+          </div>
+          <div class="commitment-grid">
+            <article class="commitment-card">
+              <div class="commitment-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg>
+              </div>
+              <h4>Quality</h4>
+              <p>Delivering dependable products designed to meet demanding industrial applications.</p>
+            </article>
+            <article class="commitment-card">
+              <div class="commitment-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+              </div>
+              <h4>Reliability</h4>
+              <p>Building long-term relationships through consistent supply and responsive service.</p>
+            </article>
+            <article class="commitment-card">
+              <div class="commitment-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
+              </div>
+              <h4>Technical Expertise</h4>
+              <p>Supporting customers with application-oriented product selection and technical consultation.</p>
+            </article>
+            <article class="commitment-card">
+              <div class="commitment-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v8"></path><path d="m4.93 10.93 4.24 4.24"></path><path d="M2 18h8"></path><path d="M20 18h2"></path><path d="m19.07 10.93-4.24 4.24"></path><path d="M22 22H2"></path><path d="M16 6a4 4 0 0 0-8 0"></path></svg>
+              </div>
+              <h4>Sustainability</h4>
+              <p>Enabling industries to improve water quality, purification efficiency, and resource utilization through responsible treatment solutions.</p>
+            </article>
+          </div>
+        </div>
+
+        <!-- Building Long-Term Partnerships Banner -->
+        <div class="partnerships-card">
+          <div class="partnerships-body">
+            <p class="eyebrow">Building Long-Term Partnerships</p>
+            <h3>Dynamic Carbon aims to become more than a supplier.</h3>
+            <p>We strive to be a <strong>trusted technology and solutions partner</strong> for industries seeking reliable purification and filtration solutions. From activated carbon and filtration media to complete water-treatment components, pumps, and purification systems, our goal is to provide customers with a dependable source for their industrial treatment requirements.</p>
+            <div class="tagline-box">
+              <p>With a customer-focused approach, timely delivery, technical support, and a continuously expanding solutions portfolio, <strong>Dynamic Carbon is building a stronger, cleaner, and more sustainable future for industrial water and purification.</strong></p>
+              <strong class="company-signoff">Dynamic Carbon Private Limited — Purifying Water. Enhancing Performance. Building Sustainable Solutions.</strong>
+            </div>
+            <div class="about-actions">
+              <a class="button primary" href="#quote">Request Quotation</a>
+              <a class="button secondary" href="#products">Explore Products</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="products" class="products page-section">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Products page</p>
+            <h2>Products supplied by Dynamic Carbons</h2>
+          </div>
+          <p>Browse our 6 comprehensive product categories ranging from Activated Carbon and Filtration Media to Pumps, Components, Industrial Filtration, and Air Purification.</p>
+        </div>
+        <div class="category-tabs" data-category-tabs></div>
+        <div class="product-stage">
+          <div class="product-list" data-product-list></div>
+          <aside class="product-preview">
+            <div class="product-image" data-product-image></div>
+            <span class="category-badge" data-product-category>Category</span>
+            <h3 data-product-title>Activated Carbon</h3>
+            <p data-product-description></p>
+            <div class="tag-row" data-product-tags></div>
+            <div class="preview-actions">
+              <button class="button secondary block-btn" type="button" data-open-product-detail>View Full Specifications</button>
+              <a class="button primary block-btn" href="#quote" data-product-quote-btn>Request Quote for Product</a>
+              <button class="button outline block-btn" type="button" data-open-finder>Find Suitable Product</button>
+            </div>
+          </aside>
+        </div>
+        <div class="view-more-container">
+          <button class="button primary view-more-btn" type="button" data-view-more-products>View More Products (29 Total)</button>
+        </div>
+      </section>
+
+      <section id="applications" class="applications page-section soft">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Applications</p>
+            <h2>Solutions by use case</h2>
+          </div>
+        </div>
+        <div class="application-stage">
+          <div class="application-bg" data-application-bg></div>
+          <div class="application-list" data-application-list></div>
+        </div>
+      </section>
+
+      <section id="ai-tools" class="ai-tools page-section">
+        <div class="section-heading centered">
+          <p class="eyebrow">AI tools</p>
+          <h2>AI Product Finder and AI Sales Assistant</h2>
+          <p>The AI features help collect buyer requirements, recommend potentially suitable products from approved information, and create CRM leads when technical review is needed.</p>
+        </div>
+        <div class="feature-grid two">
+          <article class="tool-panel">
+            <h3>AI Product Finder</h3>
+            <p>Step-by-step guided flow for application, product, quantity, location and buying timeline.</p>
+            <button class="button primary" type="button" data-open-finder>Start Product Finder</button>
+          </article>
+          <article class="tool-panel">
+            <h3>AI Sales Assistant</h3>
+            <p>Answers product questions, captures leads, routes technical questions and avoids unsupported claims.</p>
+            <button class="button secondary" type="button" data-chat-open>Talk to AI</button>
+          </article>
+        </div>
+      </section>
+
+      <section id="resources" class="resources page-section soft">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Resources</p>
+            <h2>Technical documents and buyer resources</h2>
+          </div>
+        </div>
+        <div class="resource-list" data-resource-list></div>
+      </section>
+
+      <section id="quote" class="quote-page page-section">
+        <div class="quote-intro">
+          <p class="eyebrow">Quotation request page</p>
+          <h2>Request a quotation</h2>
+          <p>Share your product, application, quantity, delivery location and timeline. The CRM will capture the enquiry and calculate a lead score for follow-up.</p>
+          <ul class="check-list">
+            <li>Creates a CRM lead</li>
+            <li>Scores the lead as HOT, WARM or COLD</li>
+            <li>Queues mock email and WhatsApp follow-up</li>
+            <li>Keeps live integrations clearly marked as not connected</li>
+          </ul>
+        </div>
+        <form class="lead-form" data-lead-form>
+          <div class="form-grid">
+            <input name="name" placeholder="Name" autocomplete="name" required />
+            <input name="company" placeholder="Company" autocomplete="organization" required />
+            <input name="email" placeholder="Email" type="email" autocomplete="email" />
+            <input name="phone" placeholder="Phone" autocomplete="tel" />
+            <input name="whatsapp" placeholder="WhatsApp" />
+            <input name="industry" placeholder="Industry" />
+            <input name="product" placeholder="Product" />
+            <input name="application" placeholder="Application" />
+            <input name="quantity" placeholder="Quantity" />
+            <input name="location" placeholder="Delivery Location" />
+            <input name="timeline" placeholder="Timeline" />
+            <textarea name="message" placeholder="Message"></textarea>
+          </div>
+          <button class="button primary" type="submit">Submit Quotation Request</button>
+          <output class="form-result" data-form-result></output>
+        </form>
+      </section>
+
+      <section id="automation" class="automation page-section soft">
+        <div class="section-heading centered">
+          <p class="eyebrow">Sales and Marketing Automation</p>
+          <h2>Automated Sales Operations & Channels</h2>
+          <p>Integrated workflow channels powering instant lead follow-ups, quotation notifications, voice AI logs, and marketing campaign automation.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card"><h3>CRM & Pipeline</h3><p>Lead capture, lead scoring, sales stages, quotation workflow and follow-up status.</p></article>
+          <article class="feature-card"><h3>Email / WhatsApp / Voice</h3><p>Mock automation queues for follow-ups, reminders, call architecture and sales handoff.</p></article>
+          <article class="feature-card"><h3>Marketing Studio</h3><p>Campaign planning, social content calendar, advertising assistant and ROI structure.</p></article>
+          <article class="feature-card"><h3>Knowledge Base / RAG</h3><p>Approved FAQ, product and document records used by AI without inventing claims.</p></article>
+          <article class="feature-card"><h3>Analytics</h3><p>Lead quality, source performance, pipeline velocity and marketing ROI panels.</p></article>
+          <article class="feature-card"><h3>Future Portals</h3><p>Customer and dealer portal modules prepared inside the admin/dashboard architecture.</p></article>
+        </div>
+      </section>
+
+      <section id="faq" class="faq page-section">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">FAQ</p>
+            <h2>Frequently Asked Buyer Questions</h2>
+          </div>
+          <p>Find answers to common questions regarding activated carbon grades, media mesh sizes, order quantities, technical data sheets, and shipment timelines.</p>
+        </div>
+        <div class="faq-list" data-faq-list></div>
+      </section>
+
+      <section id="admin" class="dashboard page-section">
+        <div class="dashboard-main">
+          <p class="eyebrow">Admin Command Center</p>
+          <h2>Sales & Marketing Management Portal</h2>
+          <p>Select a module from the dropdown list below to inspect CRM leads, AI logs, quotation workflows, marketing plans, knowledge bases, or CMS collections.</p>
+          
+          <div class="dashboard-dropdown-container">
+            <label for="admin-module-select" class="dashboard-select-label">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M3 12h18M3 6h18M3 18h18"></path></svg>
+              <span>Select Admin View / List:</span>
+            </label>
+            <select id="admin-module-select" class="dashboard-dropdown-select" data-dashboard-select>
+              <option value="crm" selected>📊 CRM & Qualified Leads List</option>
+              <option value="assistant">🤖 AI Sales Assistant Log</option>
+              <option value="quotes">📋 Quotation & Specifications Workflow</option>
+              <option value="automation">⚡ Sales & Marketing Automation Channels</option>
+              <option value="marketing">🎯 Marketing Studio & Campaigns</option>
+              <option value="knowledge">📚 RAG Knowledge Base & FAQs</option>
+              <option value="admin">⚙️ Admin CMS Collections & Portals</option>
+            </select>
+          </div>
+
+          <aside class="dashboard-nav">
+            <strong>Quick Modules:</strong>
+            <button class="active" type="button" data-dashboard-tab="crm">CRM Leads</button>
+            <button type="button" data-dashboard-tab="assistant">AI Sales</button>
+            <button type="button" data-dashboard-tab="quotes">Quotations</button>
+            <button type="button" data-dashboard-tab="automation">Automation</button>
+            <button type="button" data-dashboard-tab="marketing">Marketing</button>
+            <button type="button" data-dashboard-tab="knowledge">Knowledge</button>
+            <button type="button" data-dashboard-tab="admin">CMS Admin</button>
+          </aside>
+
+          <div class="dashboard-grid" data-dashboard-content></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>
+        <img class="footer-logo" src="./assets/logo.png" alt="Dynamic Carbon - Partners in Success" />
+        <p>Activated carbon & water treatment media.</p>
+      </div>
+      <div>
+        <p class="eyebrow">Pages</p>
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#quote">Quotation Request</a>
+        <a href="#admin">Admin</a>
+      </div>
+      <div>
+        <p class="eyebrow">Contact</p>
+        <a href="tel:+919972482636">+91 99724 82636</a>
+        <a href="mailto:sales@dynamiccarbons.in">sales@dynamiccarbons.in</a>
+      </div>
+      <div>
+        <p class="eyebrow">AI Sales Assistant</p>
+        <button class="text-link" type="button" data-chat-open>Find the right product</button>
+        <small>Privacy Policy / Terms / Cookie Policy / Copyright</small>
+      </div>
+    </footer>
+
+    <a class="whatsapp-float" href="https://wa.me/919972482636" aria-label="WhatsApp Dynamic Carbons sales">WhatsApp</a>
+    <button class="chat-launcher" type="button" data-chat-open>
+      <span>DYNAMIC AI</span>
+      <small>Need help finding the right media?</small>
+      <strong>Talk to AI</strong>
+    </button>
+
+    <dialog class="finder-modal" data-finder-modal>
+      <button class="modal-close" type="button" data-close-finder aria-label="Close product finder">Close</button>
+      <div class="finder-panel">
+        <div>
+          <p class="eyebrow">AI Product Finder</p>
+          <h2 data-finder-question>What is your application?</h2>
+          <div class="step-row" data-finder-steps></div>
+        </div>
+        <div class="option-grid" data-finder-options></div>
+        <div class="finder-output" data-finder-output></div>
+      </div>
+    </dialog>
+
+    <dialog class="chat-modal" data-chat-modal>
+      <div class="chat-window">
+        <header>
+          <div>
+            <strong>DYNAMIC CARBONS AI</strong>
+            <small>Application & Product Assistant</small>
+          </div>
+          <button type="button" data-chat-close aria-label="Close AI chat">Close</button>
+        </header>
+        <div class="chat-log" data-chat-log></div>
+        <form class="chat-form" data-chat-form>
+          <input name="message" placeholder="Ask about products, applications or quotes" autocomplete="off" />
+          <button class="button primary" type="submit">Send</button>
+        </form>
+      </div>
+    </dialog>
+
+    <!-- Full-Screen Deep Blue Navigation Overlay matching Photo 5 -->
+    <div class="fullmenu-overlay" data-fullmenu-overlay aria-hidden="true">
+      <div class="fullmenu-container">
+        <div class="fullmenu-header">
+          <img class="fullmenu-logo" src="./assets/logo.png" alt="Dynamic Carbon - Partners in Success" />
+          <button class="fullmenu-close" type="button" data-fullmenu-close aria-label="Close navigation menu">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+          </button>
+        </div>
+
+        <nav class="fullmenu-nav">
+          <a class="fullmenu-link" href="#home" data-fullmenu-item>Home</a>
+          <a class="fullmenu-link" href="#about" data-fullmenu-item>About Us</a>
+          <a class="fullmenu-link" href="#products" data-fullmenu-item>Our Products</a>
+          <a class="fullmenu-link" href="#applications" data-fullmenu-item>Our Services</a>
+          <a class="fullmenu-link" href="#quote" data-fullmenu-item>Quotation Request</a>
+          <a class="fullmenu-link" href="#ai-tools" data-fullmenu-item>AI Tools</a>
+          <a class="fullmenu-link" href="#resources" data-fullmenu-item>Resources</a>
+          <a class="fullmenu-link" href="#admin" data-fullmenu-item>Admin Command Center</a>
+        </nav>
+
+        <div class="fullmenu-actions">
+          <button class="button fullmenu-brochure-btn" type="button" data-brochure-open>View Brochure</button>
+        </div>
+
+        <div class="fullmenu-contact">
+          <p class="fullmenu-contact-note">Hi, we are always open for cooperation & suggestions, contact us in one of the ways below:</p>
+          
+          <div class="fullmenu-contact-details">
+            <a class="contact-line" href="tel:+919972482636">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              <span>+91 99724 82636 / +91 90280 46401</span>
+            </a>
+            <a class="contact-line" href="mailto:sales@dynamiccarbons.in">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              <span>sales@dynamiccarbons.in</span>
+            </a>
+          </div>
+
+          <div class="fullmenu-socials">
+            <a class="social-icon-btn" href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            </a>
+            <a class="social-icon-btn" href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+            </a>
+            <a class="social-icon-btn" href="https://wa.me/919972482636" target="_blank" rel="noopener" aria-label="WhatsApp">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+            </a>
+          </div>
+
+          <div class="fullmenu-copyright">
+            <p>Copyright © 2026, Dynamic Carbons. All rights reserved. Designed & Developed By Dynamic Carbons</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Brochure Viewer Modal -->
+    <dialog class="brochure-modal" data-brochure-modal>
+      <button class="modal-close" type="button" data-brochure-close aria-label="Close brochure modal">Close</button>
+      <div class="brochure-panel">
+        <p class="eyebrow">Product Catalogue & Technical Brochure</p>
+        <h2>Dynamic Carbons Corporate Brochure</h2>
+        <p>Explore our comprehensive product specifications, iodine values, mesh sizes, and application guidelines across all 6 core product categories.</p>
+        <div class="brochure-preview-box">
+          <div class="brochure-badge">PDF Preview</div>
+          <h3>Dynamic_Carbons_Catalogue_2026.pdf</h3>
+          <p>Size: 4.8 MB • Includes TDS, SDS, and Application Matrices</p>
+          <a class="button primary" href="#resources" data-brochure-download>Download Full Brochure</a>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- Dedicated Product Detail View Modal -->
+    <dialog class="product-detail-modal" data-product-detail-modal>
+      <div class="product-detail-window">
+        <header class="detail-header">
+          <button class="button outline detail-back-btn" type="button" data-close-product-detail>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"></polyline></svg>
+            <span>Back to Products</span>
+          </button>
+          <span class="category-badge" data-detail-category>Activated Carbon</span>
+          <button class="modal-close" type="button" data-close-product-detail aria-label="Close product details">Close</button>
+        </header>
+
+        <div class="product-detail-grid">
+          <div class="detail-media-col">
+            <div class="detail-image-box" data-detail-image></div>
+            <div class="detail-tags-box" data-detail-tags></div>
+            
+            <div class="detail-quick-specs">
+              <strong>Technical Summary</strong>
+              <ul class="specs-list">
+                <li><span>Category:</span> <strong data-spec-cat>Activated Carbon</strong></li>
+                <li><span>Packaging:</span> <strong data-spec-packaging>25kg bags / 500kg Jumbo Bags</strong></li>
+                <li><span>Availability:</span> <strong class="status-badge">In Stock & Ready to Ship</strong></li>
+                <li><span>Quality Grade:</span> <strong>Industrial & Food Grade Tested</strong></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="detail-info-col">
+            <h1 data-detail-title>Granular Activated Carbon</h1>
+            <p class="detail-description" data-detail-description></p>
+
+            <div class="detail-section-box">
+              <h3>Key Features & Technical Advantages</h3>
+              <ul class="check-list" data-detail-features>
+                <li>High surface area and superior adsorption capacity</li>
+                <li>Excellent mechanical hardness and low dust generation</li>
+                <li>Optimized pore distribution for rapid target contaminant removal</li>
+                <li>Compliant with municipal water and industrial treatment standards</li>
+              </ul>
+            </div>
+
+            <div class="detail-section-box">
+              <h3>Suitable Applications</h3>
+              <div class="application-tags-grid" data-detail-applications></div>
+            </div>
+
+            <div class="detail-quote-box">
+              <div>
+                <strong>Need Price Quote or Specification Sheet?</strong>
+                <p>Submit your quantity and delivery location for direct commercial pricing.</p>
+              </div>
+              <a class="button primary" href="#quote" data-detail-quote-btn>Request Quote for Product</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- Dedicated Solution Detail View Modal -->
+    <dialog class="solution-detail-modal" data-solution-detail-modal>
+      <div class="product-detail-window">
+        <header class="detail-header">
+          <button class="button outline detail-back-btn" type="button" data-close-solution-detail>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"></polyline></svg>
+            <span>Back to Solutions</span>
+          </button>
+          <button class="modal-close" type="button" data-close-solution-detail aria-label="Close solution details">Close</button>
+        </header>
+
+        <div class="solution-detail-body" data-solution-detail-body>
+          <!-- Solution Guide Content Rendered Here -->
+        </div>
+      </div>
+    </dialog>
+
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>
