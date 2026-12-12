@@ -4,10 +4,15 @@ node_modules/
 backend/
 public/
 src/app/
+src/components/
+src/lib/
 next.config.js
 next-env.d.ts
 tsconfig.json
 tailwind.config.js
 postcss.config.js
+package-lock.json
+scripts/
+server.js
 .DS_Store
 Thumbs.db

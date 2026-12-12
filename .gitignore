@@ -1,6 +1,16 @@
 node_modules/
 .next/
 .vercel/
-backend/__pycache__/
+backend/
+public/
+src/app/
+src/components/
+src/lib/
+next.config.js
+next-env.d.ts
+tsconfig.json
+tailwind.config.js
+postcss.config.js
+package-lock.json
 .DS_Store
 Thumbs.db
